@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+nbproject/private/
+
+# Compiled files
+*.class
